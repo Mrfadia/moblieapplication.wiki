@@ -1,3 +1,7 @@
+Name:- Ridham Fadia
+studentID:- 7730450
+
+
 Welcome to the moblieapplication wiki!
 
 A SMS app sometimes needs structured user input. I am sending links to a web page form in the SMS message and capture the structured input in the same app that implements the SMS web hook. application will add delivery to the SMS bot by collecting payment from the Paypal sandbox through a form I linked to in SMS.
